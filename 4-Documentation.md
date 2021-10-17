@@ -1,4 +1,14 @@
-## Readme
+## Citation
+
+If your work is something people cite, like a report or a software package, add a `CITATION.md` file or add citation information to the `Readme.md` file. You can create a [DOI](https://github.com/Openscapes/2021-noaa-nmfs/wiki/8-DOIs) for software. Not all repositories are things that someone would cite however so this is not something one always adds.
+
+## Derivation work and use
+
+In some cases, you might want to add a statement about "fair use" and "fair attribution" to your repo. That really depends on what the repo is about. I tend to add this when I am sharing teaching material and I want to be clear that it is fine to copy the repo material and re-work it for other uses.
+
+## Tools 
+
+### Readme
 
 `Readme.md` is shown at the bottom of a GitHub repo and can be minimal or complex. Note, for an organization you should give some thought to standardizing the content of your Readme's and including a disclaimer at the bottom. See the Fisheries Integrated Toolbox example.
 
@@ -8,20 +18,20 @@
 * Here is a Python example from USGS [geomag-algorithms](https://github.com/usgs/geomag-algorithms) and [groundmotion-processing](https://github.com/usgs/groundmotion-processing)
 * [NPS acoustics])https://github.com/nationalparkservice/acoustic_discovery) example with lots of images.
 
-## GitHub wiki
+### GitHub wiki
 
 * [EPA API tool](https://github.com/USEPA/USEEIO_API), [EPA useeior package](https://github.com/USEPA/useeior/wiki). 
 * [College scorecard](https://github.com/RTICWDT/college-scorecard/wiki)
 
-## **pkgdown**
+### **pkgdown**
 
 If you are preparing an R package, then the [**pkgdown**](https://pkgdown.r-lib.org/) R package is the way that people make websites directly from their R package documentation. The Fisheries Integrated Toolbox has a NMFS branded **pkgdown** template that you can use. It'll add all the NOAA Fisheries branding and colors.  [pkgdown Template](https://github.com/nmfs-fish-tools/pkgdownTemplate). There are many examples of **pkgdown** sites on GitHub. The key file to change is `pkgdown/_pkgdown.yml` and I find it easiest to poke around GitHub and find version of that file to copy and modify.
 
-## **bookdown**
+### **bookdown**
 
 [**bookdown**](https://bookdown.org/) is also very popular for making documentation and RStudio makes it easy to build books. Here is an example of [one of my bookdown books](https://nwfsc-timeseries.github.io/atsa-labs/). Here is a **bookdown** lab manual written by one of the first Openscapes cohort teams as their team project: [Fay Lab Manual](https://thefaylab.github.io/lab-manual/). A **bookdown** book is just a collection of Rmarkdown files. You write those and **bookdown** makes it into the online book, which you can put on GitHub Pages.
 
-## Other
+### Other
 
 Another common way to include documentation is a folder with the documentation (in whatever format you want) with links to that from the Readme file or GitHub Pages.
 
