@@ -1,6 +1,4 @@
-## Code of Conduct
-
-# Background
+## Background
 
 Read about why it is important to have code of conduct for your GH organization (and repos for open source products) and how to manage conduct to support better collaborative communities: [Contributor Covenant](https://www.contributor-covenant.org/).
 
