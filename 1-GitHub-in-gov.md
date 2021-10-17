@@ -8,23 +8,32 @@ GitHub has been used by government agencies and staff for many years; some agenc
 
 *Organization* = A collection of related repositories (products or not) AND the organization-level project management tools associated with those (project boards, team discussions, landing page). Anyone can create a GH organization. Think of it like a collection of folders on your computer. Individuals can use these or teams, e.g. Eli has 3 individual GH orgs for different projects, 3 team orgs for team projects and is a member of a few *branded* GH organizations.
 
-*Branded organization* = An organization that is associated with a particular official organization, like the [Pacific Marine Environmental Laboratory](https://github.com/NOAA-PMEL). An organization might be at the agency level, like [US Geological Survey](https://github.com/usgs), but really most of the action is at at lower organization level with the higher level either mirroring or linking to a lower level organization or acting as the platform for a official release while development happens lower. This isn't always the case, for example [U.S. General Services Administration](https://github.com/GSA) has hundreds of repos and contributors.
 
-*Individual GH account* = A individual's GH account. You can have personal repositories that are not in a GH organization. For many people, their personal repos are a mix of sandbox/junk stuff or stuff you've copied and real work, like stuff you are not planning to delete. For example, I (Eli) have 43 individual repos in my personal account but they are all sandboxy things. Anything that is project related is in a GH organization. Note, keep personal and work GH accounts separate. For example, for me anything math or fisheries science- or climate science-related is within my work realm and is on my work GH, but I also toy with sports statistics and that is in a personal GH account.
+Government agencies use some kind of public domain license, but which one used varies a bit. For NOAA Fisheries products, see the material in the Fisheries Integrated Toolbox. This group has been working the last couple years on developing boilerplate disclaimers and licenses for NMFS open source products.
 
-## General structure
+## Licenses
 
-* Official public products
-  - A product used widely or for critical analyses. These will go through a structured review and testing process of some sort (how that looks depends on the product. How formal this process is really varies depending on agency and what the product is. 
-  - A minor product that is public but not for critical analyses and might just be for a small, specific task. These tend to go through testing by the individual who prepares the repo.
+Work of the United States government that is done by US federal employees as part of their official duties is [in the public domain](https://fairuse.stanford.edu/overview/public-domain/welcome/#us_government_works) within the United States of America and cannot be copyrighted. Code (or anything else) developed by US federal employees should have a notice that the work is in the public domain. Additionally it is common to waive copyright and related rights in the work worldwide through the CC0 1.0 Universal public domain dedication.
 
-* Unofficial public repos
-  - GH used to track code and project for an individual or team. Most GH repos that you see on NOAA branded GH organizations fall into this category. The product is not a *finished* product but the material is open source.
-  - Personal, but work-related maybe tangentially, repositories. For example, during Openscapes, you'll be making repos and that would fall into this category.
+There are two main licenses used for products by federal agencies (or their employees) on GitHub: Creative Commons license (CC0-1.0) and the GNU General Public License v3. [CC0-1.0 is a very broad declaration of public domain](https://creativecommons.org/publicdomain/zero/1.0/) while [GPL-3 is explicit about derivative works and how those works must retain an open source license](https://www.gnu.org/licenses/gpl-3.0.en.html).
 
-* Private repos
-  - Use of cloud storage for sensitive or confidential data is rapidly evolving within the federal system, so who knows how this will look in 2-5 years. But right now, do not put sensitive or confidential data or information into github.com even into private repos. For NWFSC folks, we have an internal GH server for that purpose.
-  - Many teams or individuals use private repos for development work or not for the public.
+* The [NOAA Fisheries Integrated Toolbox](https://noaa-fisheries-integrated-toolbox.github.io/) recommends [GPL-3](https://github.com/nmfs-fish-tools/Resources/blob/master/LICENSE) over CC0-1.0 since the latter is not designed specifically for software. An [additional note](https://github.com/nmfs-fish-tools/Resources/blob/master/LICENSE.md) is added to clarify that the material is a US Government work. See their [Resources](https://github.com/nmfs-fish-tools/Resources) repository.
+* Other [NOAA Affiliated GitHub organizations](https://github.com/NOAAGov/NOAA-Affiliated-Projects) use a mix of GPL-3 and CC0-1.0.
+* USGS uses [CC0-1.0 License + additional info](https://github.com/usgs/best-practices/blob/master/LICENSE.md)
+* EPA seems to use CC0-1.0 License, e.g. [useeior](https://github.com/USEPA/useeior)
+* CISA also seems to use CC0-1.0 License, e.g. [Sparrow](https://github.com/cisagov/Sparrow#license)
+* Dept of Labor also uses CC0-1.0 License + additional info, e.g. [ableist language app](https://github.com/USDepartmentofLabor/ableist-language-detector/blob/main/LICENSE.md)
+* NASA uses [Apache 2.0](https://github.com/nasa/astrobee/blob/master/LICENSE) mostly
+* GSA uses [CC0-1.0 License](https://github.com/18F/fedramp-data#public-domain)
+* I use [CC0-1.0](https://github.com/nwfsc-timeseries/MARSS/blob/master/License.md) with a note at the top that the work is a US federal government work by US federal employees as part of their official duties.
+
+## Disclaimers
+
+Besides the license, code from federal agencies should also have a disclaimer that the code is 'as is' and the user assumes responsibility for its use. 
+
+* The Fisheries Integrated Toolbox has a [Disclaimer](https://github.com/nmfs-fish-tools/Resources/blob/master/Disclaimer.md) for US Government products in its [Resources](https://github.com/nmfs-fish-tools/Resources) repo.
+* The repos on the EPA organization use a few different (albeit similar) disclaimers. [Generic](https://github.com/USEPA/CMAQ#epa-disclaimer),  [GitHub specific](https://github.com/USEPA/useeior#disclaimer).
+* [CISA repos](https://github.com/cisagov/Sparrow#legal-disclaimer) have a bit of an ad hoc disclaimer.
 
   
 ## GitHub in NOAA & NMFS
