@@ -1,11 +1,3 @@
-## Citation
-
-If your work is something people cite, like a report or a software package, add a `CITATION.md` file or add citation information to the `Readme.md` file. You can create a [DOI](https://github.com/Openscapes/2021-noaa-nmfs/wiki/8-DOIs) for software. Not all repositories are things that someone would cite however so this is not something one always adds.
-
-## Derivation work and use
-
-In some cases, you might want to add a statement about "fair use" and "fair attribution" to your repo. That really depends on what the repo is about. I tend to add this when I am sharing teaching material and I want to be clear that it is fine to copy the repo material and re-work it for other uses.
-
 ## Tools 
 
 ### Readme
