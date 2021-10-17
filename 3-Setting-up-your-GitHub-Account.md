@@ -1,4 +1,4 @@
-Setting up your GitHub Account for you or an organization
+# Setting up your GitHub Account for you or an organization
 
 ## Readme.md 
 
