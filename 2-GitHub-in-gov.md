@@ -66,7 +66,3 @@ Be aware that this structure is rapidly evolving. Currently NOAA doesn't have a 
 * [USDA](https://github.com/usda)
 * [National Parks Service](https://github.com/nationalparkservice)
 * See also this list by GitHub. Scroll down to the bottom for the US Research Labs. [GitHub in Government](https://government.github.com/community/)
-
-## Derivation work and use
-
-In some cases, you might want to add a statement about "fair use" and "fair attribution" to your repo. That really depends on what the repo is about. I tend to add this when I am sharing teaching material and I want to be clear that it is fine to copy the repo material and re-work it for other uses.
