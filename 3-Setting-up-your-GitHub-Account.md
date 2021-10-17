@@ -1,15 +1,15 @@
-# For you or an organization
+Setting up your GitHub Account for you or an organization
 
 ## Readme.md 
 
-You can have a `Readme` pinned at the top of your GitHub page, e.g. `github.com/<your-org>` or `github.com/<your-username>`.
+You can have a `Readme` pinned at the top of your GitHub page from a repo in your account with the same name as your account, e.g. `github.com/<your-org>` or `github.com/<your-username>`.
 
-* Your personal GitHub account: 1. Create a repo called <your-username> (so I would create one called `eeholmes`). 2. In that put `Readme.md`
+* Your personal GitHub account: 1. Create a repo called <your-username> (so I would create one called `eeholmes`). 2. In that put `Readme.md` An example of a README.md file you might like to use for this can be found [here](https://github.com/nmfs-openscapes/template_website_cv/blob/main/README_example.md). 
 * Your organization GitHub account: 1. Create a repo called `.github` (note the "."). 2. Create a folder in that called `profile`. 3. In that put `Readme.md`.
 
 ## GitHub Pages
 
-You can create customized webpage also.  It will have the form `username.github.io`. Example from my accounts: https://eeholmes.github.io/ and
+You can create customized webpage also.  It will have the form `username.github.io`. Example from my accounts: https://eeholmes.github.io/, https://nmfs-openscapes.github.io/template_website_cv/ ([repo](https://github.com/nmfs-openscapes/template_website_cv)), and
 https://nwfsc-math-bio.github.io/
 
 1. Create a repo called <your-username> or if an organization, <your-orgname>. So for me, the repo would be called `eeholmes`
@@ -20,7 +20,7 @@ https://nwfsc-math-bio.github.io/
 
 ## Readme.md
 
-A plain `Readme.md` file in your repo ([Readme](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#readme)) is the most common landing page. You can just have user scroll down to the bottom of the repo page to see this (most common approach). You can make Readme files pretty snazzy. Examples [here](https://project-awesome.org/matiassingers/awesome-readme) and [here](https://github.com/abhisheknaiidu/awesome-github-profile-readme).
+A plain `Readme.md` file in your repo ([Readme](https://github.com/nmfs-openscapes/.github/wiki/4-Documentation#readme)) is the most common landing page. You can just have user scroll down to the bottom of the repo page to see this (most common approach). You can make Readme files pretty snazzy. Examples [here](https://project-awesome.org/matiassingers/awesome-readme) and [here](https://github.com/abhisheknaiidu/awesome-github-profile-readme).
 
 But there are other ways that you can create landing pages that are more customized and complex using GitHub Pages. In this case, the landing page URL will be `<username or orgname>.github.io` for the org or user and `<username or orgname>.github.io\<reponame>` for an individual repo.
 
