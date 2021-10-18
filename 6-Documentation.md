@@ -1,3 +1,7 @@
+## Resources
+
+[FIT: Code Documentation](https://noaa-fisheries-integrated-toolbox.github.io/resources/best-practices/code-documentation/)
+
 ## Tools 
 
 ### Readme
