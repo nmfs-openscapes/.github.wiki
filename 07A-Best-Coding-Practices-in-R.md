@@ -11,8 +11,11 @@ Prepared by: Caitlin Allen Akselrud - NOAA Federal
 Let go of your entrenched habits in favor of group consistency!
 
 ## Standard file structure:
+
 This file structure example is based on R code, and other softwares may have slightly different configurations. At a minimum, your file structure should generally be in keeping with Wilson et al. (2017, see Box 3). For R code and R projects, your file structure should minimally include:
+
 |- project_name
+
 |- 	- project_name.Rproj
 
 |- 	- code
@@ -28,7 +31,8 @@ This file structure example is based on R code, and other softwares may have sli
 |- 	- output
 
 
-You may include subfolders within your folders, such as:
+**You may include subfolders within your folders, such as:**
+
 |- project_name
 
 |- 	- data
@@ -36,7 +40,8 @@ You may include subfolders within your folders, such as:
 |- 		- - data_raw
 
 
-Or add a year folder for annual projects, such as:
+**Or add a year folder for annual projects, such as:**
+
 |- project_name
 
 |- 	- [year]
@@ -46,7 +51,8 @@ Or add a year folder for annual projects, such as:
 |- 		- - [other standard subfolders] 
 
 
-You may also wish to add additional folders, such as:
+**You may also wish to add additional folders, such as:**
+
 |- project_name
 
 |- 	- presentations
@@ -65,6 +71,7 @@ You may also wish to add additional folders, such as:
 
 
 An example function for automatically building these folders for a new project is here, or you can use the following code:
+
 ```{r}
 # here are the names of the file folders you want to create:
 dirs = c("code", "data", "documentation", "figures", "functions", "output")
