@@ -1,3 +1,5 @@
+[FIT: How to contribute to GitHub Repos](https://noaa-fisheries-integrated-toolbox.github.io/resources/onboarding/contributing/)
+
 ## Issues
 
 Issues are by far the most widely used project tracking mechanism.
