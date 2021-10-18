@@ -14,7 +14,13 @@ Here are examples of DOIs created for agency software products
 
 ### Zenodo 
 
+A public GitHub repository is an option but not completely ideal as the code may change and GitHub may not be around forever. Therefore, proper archives such as Zenodo (https://zenodo.org/) are preferable.
+
 Note Zenodo has [GitHub integration](https://help.zenodo.org/) for archiving your GitHub releases.
+
+### Socrata 
+
+Socrata also has publicly accessible archived data with a permanent record. You can contact your NOAA database manager to discuss options for archiving additional data. 
 
 ### Badges
 
