@@ -40,6 +40,6 @@ key_set_with_value(service = "test service",
     - When a project is ready to go public, consider scanning the historical commits for links, names, or passwords. Alternatively, start a new repo with the files that you are sure do not have user links, names, or passwords. 
 - Practice using dotenv and keyring. The chance of sharing unintended information will be decreased once these tools are part of our respective workflows. 
 
-## The information above was inspired by the following:
+### The information above was inspired by the following:
 - [Using dotenv to Hide Sensitive Information in R](https://towardsdatascience.com/using-dotenv-to-hide-sensitive-information-in-r-8b878fa72020)
 - [Databases using R - Securing Credentials](https://db.rstudio.com/best-practices/managing-credentials/)
