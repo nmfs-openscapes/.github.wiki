@@ -1,0 +1,1 @@
+[Creative Commons v1.0 Universal license](https://creativecommons.org/publicdomain/zero/1.0/)
