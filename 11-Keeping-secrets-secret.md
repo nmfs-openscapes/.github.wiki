@@ -21,7 +21,7 @@ This example is curtesy of [Adyan Rios](https://github.com/AdyanRios-NOAA) from 
 
 ## Example 2 - Using {[keyring](https://r-lib.github.io/keyring/index.html)} to hide personal user names and passwords:
 - This method is suited for storing personal information that individuals on a team use to access their respective databases
-- ["Each keyring can contain one or many secrets (keys). A key is defined by a service name and a password. Once a key is defined, it persists in the keyring store of the operating system. This means the keys persist beyond the termination of and R session. Specifically, you can define a key once, and then read the key value in completely independent R sessions... Note that all platforms have a default keyring, and key_get(), etc. will use that automatically."](https://github.com/r-lib/keyring)
+- "Each keyring can contain one or many secrets (keys). A key is defined by a service name and a password. Once a key is defined, it persists in the keyring store of the operating system. This means the keys persist beyond the termination of and R session. Specifically, you can define a key once, and then read the key value in completely independent R sessions... Note that all platforms have a default keyring, and key_get(), etc. will use that automatically." [keyring help files](https://github.com/r-lib/keyring)
 - Practice:
     - After installing and loading the package, store your username with password using `key_set_with_value()`
     -  Bring your username and password into your code as needed with key_list() and key_get()
