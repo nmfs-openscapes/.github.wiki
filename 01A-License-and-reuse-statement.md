@@ -1,0 +1,3 @@
+## Public Domain Work
+
+This wiki is in the public domain under the [Creative Commons v1.0 Universal license](https://creativecommons.org/publicdomain/zero/1.0/).  You can copy, modify, and distribute the work, all without asking permission. We encourage you to reuse and rework the material as you see fit.
