@@ -43,3 +43,7 @@ key_set_with_value(service = "test service",
 ### The information above was inspired by the following:
 - [Using dotenv to Hide Sensitive Information in R](https://towardsdatascience.com/using-dotenv-to-hide-sensitive-information-in-r-8b878fa72020)
 - [Databases using R - Securing Credentials](https://db.rstudio.com/best-practices/managing-credentials/)
+
+## Attribution
+
+Adapted from material compiled by [Adyan Rios](https://github.com/AdyanRios-NOAA) from the SEDAR. 
