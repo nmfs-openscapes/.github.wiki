@@ -2,7 +2,7 @@
 
 A Readme file at the top of your repo or a landing page helps users navigate your material and creates branding. For example, here is what you see at [github.com/eeholmes](https://github.com/eeholmes) (on Nov 2021). It is a Readme at the top of the profile that directs readers the organizations and repos of this user.
 
-![eeholmes Readme](https://raw.githubusercontent.com/nmfs-openscapes/.github/main/images/eeholms.png)
+![eeholmes Readme](https://raw.githubusercontent.com/nmfs-openscapes/.github/main/images/eeholmes.png)
 
 You can also create a landing page. Here is the Fisheries Integrated Toolbox landing page.
 
