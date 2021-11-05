@@ -34,4 +34,5 @@ Another common way to include documentation is a folder with the documentation (
 * [EPA CMAQ repo](https://github.com/USEPA/CMAQ) has a folder called `DOCS` in the repo which holds documentation in markdown format, `.md`. The Readme points to those files and because they are markdown, you see them as formatted (not raw) text.
 * [USGS shakemap](http://usgs.github.io/shakemap/) created a webpage which is kept in the `docs` folder. GitHub Pages then points to that folder.
 * [Sphinx](http://sphinx-doc.org/) documentation is used by Python users and is a bit like **bookdown** in appearance but uses a different markup language (rst). Here are examples from [USGS geobipy](https://usgs.github.io/geobipy/) and [gmprocess](https://gmprocess.readthedocs.io/en/latest/index.html). The html output is put in the `docs` folder and GitHub Pages is pointed to that.
+* [Quarto](https://quarto.org/) documentation allows both Jupyter and Rmd files. NASA Openscapes is using this for their [hackathon documentation](https://nasa-openscapes.github.io/2021-Cloud-Hackathon/).
 
