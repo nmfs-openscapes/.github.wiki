@@ -1,4 +1,14 @@
-# Setting up your GitHub Account for you or an organization
+# Entry and landing pages your GitHub personal account or organization
+
+A Readme file at the top of your repo or a landing page helps users navigate your material and creates branding. For example, here is what you see at [github.com/eeholmes](https://github.com/eeholmes) (on Nov 2021). It is a Readme at the top of the profile that directs readers the organizations and repos of this user.
+
+You can also create a landing page. Here is the Fisheries Integrated Toolbox landing page.
+
+
+You also easily make landing pages to navigate through multiple files within a repository. Here is an example:
+
+
+
 
 ## Readme.md 
 
@@ -36,7 +46,10 @@ Another easy way to make a landing page is from a Rmarkdown file named `index.Rm
 
 One of the options in RStudio is to make a website from a collection of Rmarkdown files. This is an easy way to develop a more complex webpage. Here is an example from my R Workflow course [RWorkflow 2021](https://github.com/RVerse-Tutorials/RWorkflow-NWFSC-2021). Link to the repo is in the upper left. Here's another example from one of our speakers: [R Workshop For Social Scientists](https://emilymarkowitz-noaa.github.io/RWorkshopForSocialScientists/index.html). Building this is just a click of a button in RStudio. You can build whatever website you wanted and put that in the `docs` folder by the way. Building from Rmarkdown files just means that all you focus on is the the content.
 
-You can make a quite slick webpage by using themes such as provided by the [postcards](https://cran.r-project.org/web/packages/postcards/index.html) R package. The [NASA Openscapes page](https://nasa-openscapes.github.io/) is an example. The repository for this webpage is [here](https://github.com/NASA-Openscapes/NASA-Openscapes.github.io).
+## RStudio and Distill webpages
+
+Make a webpage from Rmd files is quite easy in RStudio. Just select New Project > Template > Webpage and it'll start you off with a template.
+You can make a quite slick webpage by using themes such as provided by the [postcards](https://cran.r-project.org/web/packages/postcards/index.html) R package. The [NASA Openscapes page](https://nasa-openscapes.github.io/) is an example. The repository for this webpage is [here](https://github.com/NASA-Openscapes/NASA-Openscapes.github.io). Once you install the distill package, you'll see a template for that when you create a new RStudio project.
 
 ## Jekyll/Hugo sites
 
