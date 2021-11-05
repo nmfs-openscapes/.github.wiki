@@ -1,14 +1,26 @@
-## GitHub best practices:
+## GitHub best practices
 
-- [ ] test
+You can use "template" repos within GitHub to help make sure each repo has the standard content. See the other wiki pages for links to the elements (such as license).
 
-* See the GitHub resources folder for GitHub use and rules at NOAA. Highlights from this document are listed below. 
-  * In each repository, include a README.md and license.md file. 
+### Repositories
 
+* Readme file that describes what the repo is
 
-## Issues
+* A License or public domain statement.
+* A NOAA disclaimer.
 
-Issues are by far the most widely used project tracking mechanism.
+Depending on the nature of the repo.
+
+* A statement on the Readme regarding how to contribute. See below for examples for different types of repos.
+* Turn on issues for issues and bug tracking.
+
+### Organizations
+
+* A .github repo with a profile folder and Readme.md file. This will appear at the top of the organization and describe what the organization is.
+* Organization code of conduct statement. See the wiki chapter for examples.
+* License and disclaimers
+* Organizational guidelines and contact information. See below for an example.
+
 
 
 ## Contributing to the repo
@@ -21,22 +33,32 @@ Here are the typical ways that repo owners convey how people can contribute.
 
    *Note* I personally do not have detailed info like the Fisheries Integrated Toolbox does on how to use GitHub issues on my big CRAN R package [MARSS](https://cran.r-project.org/package=MARSS) or any others. I have found that the questions that people post are super helpful to me and to other users, so I don't want to discourage people from posting questions and I want my responses there on the issue thread. I just add an appropriate label, like `question` (and `bug` or `enhancement`) and then close the issue once the question is resolved.
 
+## Organization guidelines
+
+Writing down the organizational guidelines is especially important if there are multiple contributors and if the GitHub organization is NOAA branded. Here are some things to consider for your guidelines.
+
+### Who can be a part of this org?
+
+  * Who can add repos? What kind (public versus private)? Examples, "Anyone can add a repository to our shared group page if they are a member of the organization." "This organization contains repositories developed by the math bio team for workshops on R. Adding repos is limited to the core team."
+  * How can someone ask to become a member? Example, "To become a member of the organization, the developer should contact their supervisor, who should be able to provide the contact information for the page administrator(s)." "To request to become an org member and contribute repos, please contact <the contact person>." 
+  * Contact person for the organization
+
+### Content maintenance and continuity
+ 
+  * How are repositories maintained? Example, "Each package author is responsible for maintaining their own package(s), and responding to issues. Please respond in a timely manner: within 2 weeks (where possible)."
+  * Consider setting up a org level project to that automatically adds issues as they are entered. This can give you an org level view of repos that have issues that are not being addressed.
+  * Archiving. When repos are no longer being maintained, how will you indicate that. Example, a "no longer maintained" statement on the Readme and that the repo is for reference purposes.
+  * Continuity 1. If the repo code in the main branch needs to stay functional, discuss guidelines for how to ensure this. Example, "Use branches for development within a code package so the main branch is always a working version." "Add a statement to the repo Readme with instructions on how to install a release and that the code in the main branch is development and may be broken."
+  * Continuity 2. Some critical repos may need continuity/backup plans if the main developer is unavailable. 
 
 
+## On-boarding, off-boarding, and continuity
 
-* Use Git and GitHub (or GitLab)
-  * The developer may use GitLab only if necessary and has no plans to include non-NOAA collaborators.
-  * Anyone can add a repository to our shared group page if they are a member of the organization. 
-  * To become a member of the organization, the developer should contact their supervisor, who should be able to provide the contact information for the page administrator(s). 
-  * Each package author is responsible for maintaining their own package(s), and responding to issues.
-   * Please respond in a timely manner: within 2 weeks (where possible).
-   * May be best to have at least one collaborator, in case the main developer is away/in the field, or someone who can respond to posted issues to let people know resolution will take longer if the developer is away. 
 
 * Use branches for development within a code package so the main branch is always a working version.
   * Repository settings: collaborators outside of NOAA should fork instead of clone projects. 
 
 * We will follow the NWFSC convention for commit messages: [https://github.com/nwfsc-assess/PacFIN.Utilities/wiki/Convention-for-commit-messages](https://github.com/nwfsc-assess/PacFIN.Utilities/wiki/Convention-for-commit-messages). 
-* Responding to issues within 2 weeks is strongly encouraged (though no one is policing you, the point is to make the code available and useful).
 
 * Keep a copy of the most updated code saved behind the NOAA firewall.
   * NOAA gold standard is to backup official code on a NOAA server (can contact [someone?] to have NOAA backup files for the developer).
