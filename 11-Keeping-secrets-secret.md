@@ -1,9 +1,12 @@
 This example is curtesy of [Adyan Rios](https://github.com/AdyanRios-NOAA) from the SEDAR team!
 
+**NEVER hard code any usernames and password login information in the code** Use another application when possible (e.g., getPass or api or rstudioapi). 
+
 ## What are some examples of sensitive information in your R code?
 
 - Database links
 - Database username and passwords
+- AWS credentials
 
 ## Example 1 - Using {[dotenv](https://github.com/gaborcsardi/dotenv)} to hide internal database links:
 
@@ -43,6 +46,15 @@ key_set_with_value(service = "test service",
 ### The information above was inspired by the following:
 - [Using dotenv to Hide Sensitive Information in R](https://towardsdatascience.com/using-dotenv-to-hide-sensitive-information-in-r-8b878fa72020)
 - [Databases using R - Securing Credentials](https://db.rstudio.com/best-practices/managing-credentials/)
+
+## AWS
+
+  * See [git-secrets](https://github.com/awslabs/git-secrets) for ensuring that you don't commit AWS credentials to a Git repo.
+
+## Secrets in code
+
+   * If you find yourself in a situation, where you need to have credentials in code, don't put that code in a local repository (connected to GitHub). Instead, `source()` a script from outside of the local repo that contains the credentials. This will ensure that it is never saved with the content for sharing with GitHub and will make it easy to systematically update passwords and usernames as needed. 
+
 
 ## Attribution
 
