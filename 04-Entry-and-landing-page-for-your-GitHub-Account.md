@@ -1,6 +1,8 @@
 # Entry and landing pages your GitHub personal account or organization
 
-A Readme file at the top of your repo or a landing page helps users navigate your material and creates branding. For example, here is what you see at [github.com/eeholmes](https://github.com/eeholmes) (on Nov 2021). It is a Readme at the top of the profile that directs readers the organizations and repos of this user.
+A Readme file at the top of your repo or a landing page helps users navigate your material and creates branding. These are easy to create in GitHub and RStudio has templates for creating navigable webpages of your content. If you have an R package on GitHub, see the wiki page on {pkgdown}.
+
+For example, here is what you see at [github.com/eeholmes](https://github.com/eeholmes) (on Nov 2021). It is a Readme at the top of the profile that directs readers the organizations and repos of this user.
 
 ![eeholmes Readme](https://raw.githubusercontent.com/nmfs-openscapes/.github/main/images/eeholmes.png)
 
