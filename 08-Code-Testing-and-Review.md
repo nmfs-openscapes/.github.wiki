@@ -21,4 +21,4 @@ Helper packages for reviews include `{goodpractice}` and `{pkgreviewer}`.
 
 ## Testing and continuous integration (CI)
 
-[Kathryn Doering, Megsie Siple, Cole Monnahan, and Bai Li contributed to this guide:](https://docs.google.com/document/d/1niw8CzrnZJSeJ-0PQ4IYD9FH9hlO8qs63v0dE6AXYmI/edit?usp=sharing)
+[Kathryn Doering, Megsie Siple, Cole Monnahan, and Bai Li contributed to this guide.](https://docs.google.com/document/d/1niw8CzrnZJSeJ-0PQ4IYD9FH9hlO8qs63v0dE6AXYmI/edit?usp=sharing)
