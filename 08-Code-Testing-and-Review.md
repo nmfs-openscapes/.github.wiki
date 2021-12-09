@@ -16,7 +16,7 @@ Helper packages for reviews include `{goodpractice}` and `{pkgreviewer}`.
 
 ## Backwards Compatibility
 
-[Fit](https://noaa-fisheries-integrated-toolbox.github.io/resources/best-practices/backwards-compatibility/)
+[Fit: backwards compatibility notes](https://noaa-fisheries-integrated-toolbox.github.io/resources/best-practices/backwards-compatibility/)
 
 
 ## Testing and continuous integration (CI)
