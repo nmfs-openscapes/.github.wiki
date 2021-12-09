@@ -1,23 +1,23 @@
 ## Example Repos:
  - NWFSC:
    - Kelli Johnson, Aaron Berger, Chantel Wetzel, Andi Stephens, and Ian Taylor are all using using markdown, knitr, or latex for stock assessment reports
-  - Erin Steiner automated the creation of Economic Data Reports but now that it’s all online with FISHEyE, had planned to write unformatted tech memos to word and let Al Brown (NWFSC Technical Editor) handle the formatting, but would prefer to use Rd or Rmd. https://www.fisheries.noaa.gov/west-coast/science-data/economic-data-collection-reporting 
-  - Nick Tolimeri
+   - Erin Steiner automated the creation of Economic Data Reports but now that it’s all online with FISHEyE, had planned to write unformatted tech memos to word and let Al Brown (NWFSC Technical Editor) handle the formatting, but would prefer to use Rd or Rmd. https://www.fisheries.noaa.gov/west-coast/science-data/economic-data-collection-reporting 
+   - Nick Tolimeri
  - SWFSC:
-  - Melissa Monk created the Rmarkdown  Stock Assessment Template used and adapted by many of those listed above: https://github.com/melissamonk-NOAA/StockAssessment_template
+   - Melissa Monk created the Rmarkdown  Stock Assessment Template used and adapted by many of those listed above: https://github.com/melissamonk-NOAA/StockAssessment_template
  - AFSC:
-  - Jim Ianelli is working on this presumably along with the folks to whom he forwarded an email on the subject (including the S&T folks below): Ben Williams, Cole Monnahan, Ingrid Spies
-  - Josh London with NMML has a package that does some accessibility stuff but not full 508 compliance (https://github.com/jmlondon/uswebr) - will be presented via August 13th FIT meeting (contact Corinne Bassin to attend)
+   - Jim Ianelli is working on this presumably along with the folks to whom he forwarded an email on the subject (including the S&T folks below): Ben Williams, Cole Monnahan, Ingrid Spies
+   - Josh London with NMML has a package that does some accessibility stuff but not full 508 compliance (https://github.com/jmlondon/uswebr) - will be presented via August 13th FIT meeting (contact Corinne Bassin to attend)
 S&T National Modeling Team 
-  - Christine Stawitz and Corinne Bassin are thinking about this stuff on a national level and across assessment platforms
+   - Christine Stawitz and Corinne Bassin are thinking about this stuff on a national level and across assessment platforms
  - West Coast Region
-  - Stacey Miller is coordinator for the Pacific Whiting/Hake treaty and working with Aaron and Kelli (above) and their Canadian counterparts to make all documents posted to the regional website compliant
+   - Stacey Miller is coordinator for the Pacific Whiting/Hake treaty and working with Aaron and Kelli (above) and their Canadian counterparts to make all documents posted to the regional website compliant
  - NEFSC
-  - Dan Hennen hired a contractor (Tom Price) to make their reports 508 compliant - sounds like they have a working model and are working on creating a package (pending funding?): https://tug.org/tug2020/preprints/Price-Moore-AccessibleTikZ-slides.pdf
-  - Andy Beet (EDAB) has been working on making markdown/rmarkdown docs 508 compliant. Focus has been on alt text for images. Many documents (markdown/Rmarkdown) created in EDAB have many images. Converting to word via a reference doc, then to pdf solves the alt text problem (But it’s an ugly process)
+   - Dan Hennen hired a contractor (Tom Price) to make their reports 508 compliant - sounds like they have a working model and are working on creating a package (pending funding?): https://tug.org/tug2020/preprints/Price-Moore-AccessibleTikZ-slides.pdf
+   - Andy Beet (EDAB) has been working on making markdown/rmarkdown docs 508 compliant. Focus has been on alt text for images. Many documents (markdown/Rmarkdown) created in EDAB have many images. Converting to word via a reference doc, then to pdf solves the alt text problem (But it’s an ugly process)
  - Other
-  - Rmarkdown/latex combination with source code and data for Bering Sea pollock: https://github.com/afsc-assessments/EBSpollock
-  - Assessment template (very minimal and I am working on updating it with the latest commits so give me a week) but creates a tagged pdf with alt text github.com/nwfsc-assess/sa4ss
+   - Rmarkdown/latex combination with source code and data for Bering Sea pollock: https://github.com/afsc-assessments/EBSpollock
+   - Assessment template (very minimal and I am working on updating it with the latest commits so give me a week) but creates a tagged pdf with alt text github.com/nwfsc-assess/sa4ss
 
 ## Resources
  - tinytex:https://yihui.org/tinytex/
@@ -58,8 +58,8 @@ Comprehensive list of features of accessible documents
  - Stock assessment reports (examples [here](https://www.pcouncil.org/stock-assessments-star-reports-stat-reports-rebuilding-analyses-terms-of-reference/groundfish-stock-assessment-documents/)) in PDF format (definitely)
  - Background materials for assessment reviews?
  - Websites
-  - Can be checked using this tool [ANDI - Accessibility Testing Tool - Install](https://www.ssa.gov/accessibility/andi/help/install.html)
-  - GitHub Issue related to work on getting the r4ss HTML viewer compliant: https://github.com/r4ss/r4ss/issues/411
+   - Can be checked using this tool [ANDI - Accessibility Testing Tool - Install](https://www.ssa.gov/accessibility/andi/help/install.html)
+   - GitHub Issue related to work on getting the r4ss HTML viewer compliant: https://github.com/r4ss/r4ss/issues/411
 
 ### More info on alternative text
 
@@ -70,25 +70,25 @@ Info on alternative text for complex images https://www.w3.org/WAI/tutorials/ima
 
 Assorted links to info online
  - Tags
-  - Standards for tagging: Implementing PDF standards for Mathematical Publishing: http://web.science.mq.edu.au/~ross/TaggedPDF/PDF-standards-v2.pdf
+   - Standards for tagging: Implementing PDF standards for Mathematical Publishing: http://web.science.mq.edu.au/~ross/TaggedPDF/PDF-standards-v2.pdf
  - LaTex packages
-  - tagpdf: https://ctan.org/pkg/tagpdf
-   - [Example with make file](https://github.com/klpn/accpdf) and [pandoc issue](https://github.com/jgm/pandoc/issues/5409) talking about trials and tribulations with this method
-   - Example slide deck: https://www.latex-project.org/publications/2019-08-CAR-TUG-tagged-pdf-slides.pdf
-   - [pdfx](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/pdfx/pdfx.pdf), another LaTex package, used on top of tagpdf with an example [here](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/pdfx/). 
+   - tagpdf: https://ctan.org/pkg/tagpdf
+     - [Example with make file](https://github.com/klpn/accpdf) and [pandoc issue](https://github.com/jgm/pandoc/issues/5409) talking about trials and tribulations with this method
+    - Example slide deck: https://www.latex-project.org/publications/2019-08-CAR-TUG-tagged-pdf-slides.pdf
+    - [pdfx](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/pdfx/pdfx.pdf), another LaTex package, used on top of tagpdf with an example [here](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/pdfx/). 
  - Alternative text
-  - knitr: github knitr issue 1879 related to alternative text for figures: https://github.com/yihui/knitr/issues/1879
+   - knitr: github knitr issue 1879 related to alternative text for figures: https://github.com/yihui/knitr/issues/1879
  - Setting Language
-  - from StackExchange \usepackage[pdflang={en-US},pdftex]{hyperref}
+   - from StackExchange \usepackage[pdflang={en-US},pdftex]{hyperref}
  - rmarkdown
-  - R Markdown Cookbook (focused on HTML): https://bookdown.org/yihui/rmarkdown-cookbook/html-accessibility.html
-  - [pdf engine](https://bookdown.org/yihui/rmarkdown/pdf-document.html) - [lualatex](http://www.luatex.org/) using the following code
-  - `pdf_document: latex_engine: xelatex`
+   - R Markdown Cookbook (focused on HTML): https://bookdown.org/yihui/rmarkdown-cookbook/html-accessibility.html
+   - [pdf engine](https://bookdown.org/yihui/rmarkdown/pdf-document.html) - [lualatex](http://www.luatex.org/) using the following code
+   - `pdf_document: latex_engine: xelatex`
  - Checkers
-  - .pdf
-   - Acrobat pro
-   - [PAC 3](https://access-for-all.ch/en/pdf-accessibility-checker.html) - Free PDF Accessibility Checker 3 (2017-12-19) hosted by the [Access for all Foundation](https://access4all.ch/blog/) (Zurich, Switzerland)
-   - veraPDF
-  - .html (Web Content Accessibility Guidelines)
-   - ANDI - Accessibility Testing Tool - Install: https://www.ssa.gov/accessibility/andi/help/install.html
-   - WAVE: https://wave.webaim.org/extension/
+   - .pdf
+     - Acrobat pro
+     - [PAC 3](https://access-for-all.ch/en/pdf-accessibility-checker.html) - Free PDF Accessibility Checker 3 (2017-12-19) hosted by the [Access for all Foundation](https://access4all.ch/blog/) (Zurich, Switzerland)
+     - veraPDF
+   - .html (Web Content Accessibility Guidelines)
+     - ANDI - Accessibility Testing Tool - Install: https://www.ssa.gov/accessibility/andi/help/install.html
+     - WAVE: https://wave.webaim.org/extension/
