@@ -1,3 +1,8 @@
+## From past meetings: 
+ - 2021-12-07
+   - [Repo with examples from 2021-12-07 R UG Meeting](https://github.com/nmfs-openscapes/12-07-21-GitHub-Actions)
+   - [Recording of 2021-12-07 R UG Meeting](https://drive.google.com/file/d/1_oxKuRC-m4kzy57y3PJRfhnYIXXm5nkE/view?usp=sharing)
+
 ## Requirements
 
 ### The "Big 5" list (“the bare minimum”) 
