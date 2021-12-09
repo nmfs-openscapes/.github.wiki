@@ -1,28 +1,3 @@
-## Example Repos:
- - NWFSC:
-   - Kelli Johnson, Aaron Berger, Chantel Wetzel, Andi Stephens, and Ian Taylor are all using using markdown, knitr, or latex for stock assessment reports
-   - Erin Steiner automated the creation of Economic Data Reports but now that it’s all online with FISHEyE, had planned to write unformatted tech memos to word and let Al Brown (NWFSC Technical Editor) handle the formatting, but would prefer to use Rd or Rmd. https://www.fisheries.noaa.gov/west-coast/science-data/economic-data-collection-reporting 
-   - Nick Tolimeri
- - SWFSC:
-   - Melissa Monk created the Rmarkdown  Stock Assessment Template used and adapted by many of those listed above: https://github.com/melissamonk-NOAA/StockAssessment_template
- - AFSC:
-   - Jim Ianelli is working on this presumably along with the folks to whom he forwarded an email on the subject (including the S&T folks below): Ben Williams, Cole Monnahan, Ingrid Spies
-   - Josh London with NMML has a package that does some accessibility stuff but not full 508 compliance (https://github.com/jmlondon/uswebr) - will be presented via August 13th FIT meeting (contact Corinne Bassin to attend)
-S&T National Modeling Team 
-   - Christine Stawitz and Corinne Bassin are thinking about this stuff on a national level and across assessment platforms
- - West Coast Region
-   - Stacey Miller is coordinator for the Pacific Whiting/Hake treaty and working with Aaron and Kelli (above) and their Canadian counterparts to make all documents posted to the regional website compliant
- - NEFSC
-   - Dan Hennen hired a contractor (Tom Price) to make their reports 508 compliant - sounds like they have a working model and are working on creating a package (pending funding?): https://tug.org/tug2020/preprints/Price-Moore-AccessibleTikZ-slides.pdf
-   - Andy Beet (EDAB) has been working on making markdown/rmarkdown docs 508 compliant. Focus has been on alt text for images. Many documents (markdown/Rmarkdown) created in EDAB have many images. Converting to word via a reference doc, then to pdf solves the alt text problem (But it’s an ugly process)
- - Other
-   - Rmarkdown/latex combination with source code and data for Bering Sea pollock: https://github.com/afsc-assessments/EBSpollock
-   - Assessment template (very minimal and I am working on updating it with the latest commits so give me a week) but creates a tagged pdf with alt text github.com/nwfsc-assess/sa4ss
-
-## Resources
- - tinytex:https://yihui.org/tinytex/
- - Bookdown: https://bookdown.org/
-
 ## Requirements
 
 ### The "Big 5" list (“the bare minimum”) 
@@ -92,3 +67,29 @@ Assorted links to info online
    - .html (Web Content Accessibility Guidelines)
      - ANDI - Accessibility Testing Tool - Install: https://www.ssa.gov/accessibility/andi/help/install.html
      - WAVE: https://wave.webaim.org/extension/
+
+## Resources
+ - tinytex:https://yihui.org/tinytex/
+ - Bookdown: https://bookdown.org/
+
+## Example Repos:
+ - NWFSC:
+   - Kelli Johnson, Aaron Berger, Chantel Wetzel, Andi Stephens, and Ian Taylor are all using using markdown, knitr, or latex for stock assessment reports
+   - Erin Steiner automated the creation of Economic Data Reports but now that it’s all online with FISHEyE, had planned to write unformatted tech memos to word and let Al Brown (NWFSC Technical Editor) handle the formatting, but would prefer to use Rd or Rmd. https://www.fisheries.noaa.gov/west-coast/science-data/economic-data-collection-reporting 
+   - Nick Tolimeri
+ - SWFSC:
+   - Melissa Monk created the Rmarkdown  Stock Assessment Template used and adapted by many of those listed above: https://github.com/melissamonk-NOAA/StockAssessment_template
+ - AFSC:
+   - Jim Ianelli is working on this presumably along with the folks to whom he forwarded an email on the subject (including the S&T folks below): Ben Williams, Cole Monnahan, Ingrid Spies
+   - Josh London with NMML has a package that does some accessibility stuff but not full 508 compliance (https://github.com/jmlondon/uswebr) - will be presented via August 13th FIT meeting (contact Corinne Bassin to attend)
+S&T National Modeling Team 
+   - Christine Stawitz and Corinne Bassin are thinking about this stuff on a national level and across assessment platforms
+ - West Coast Region
+   - Stacey Miller is coordinator for the Pacific Whiting/Hake treaty and working with Aaron and Kelli (above) and their Canadian counterparts to make all documents posted to the regional website compliant
+ - NEFSC
+   - Dan Hennen hired a contractor (Tom Price) to make their reports 508 compliant - sounds like they have a working model and are working on creating a package (pending funding?): https://tug.org/tug2020/preprints/Price-Moore-AccessibleTikZ-slides.pdf
+   - Andy Beet (EDAB) has been working on making markdown/rmarkdown docs 508 compliant. Focus has been on alt text for images. Many documents (markdown/Rmarkdown) created in EDAB have many images. Converting to word via a reference doc, then to pdf solves the alt text problem (But it’s an ugly process)
+ - Other
+   - Rmarkdown/latex combination with source code and data for Bering Sea pollock: https://github.com/afsc-assessments/EBSpollock
+   - Assessment template (very minimal and I am working on updating it with the latest commits so give me a week) but creates a tagged pdf with alt text github.com/nwfsc-assess/sa4ss
+
