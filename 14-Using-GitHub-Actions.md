@@ -1,11 +1,8 @@
 ## Resources:
 
- - [Repo with examples from 2021-12-07 R UG Meeting](https://github.com/nmfs-openscapes/12-07-21-GitHub-Actions)
- - [Recording of 2021-12-07 R UG Meeting](https://drive.google.com/file/d/1_oxKuRC-m4kzy57y3PJRfhnYIXXm5nkE/view?usp=sharing)
-
-## Share your resources and descriptions of those resources below. 
-
  - General
+   - [Repo with examples from 2021-12-07 R UG Meeting](https://github.com/nmfs-openscapes/12-07-21-GitHub-Actions)
+   - [Recording of 2021-12-07 R UG Meeting](https://drive.google.com/file/d/1_oxKuRC-m4kzy57y3PJRfhnYIXXm5nkE/view?usp=sharing)
    - Eli’s Zero-to-First GitHub Action in 10min Demo: https://github.com/nmfs-openscapes/12-07-21-GitHub-Actions 
    - GitHub Actions Quick Start: https://docs.github.com/en/actions
    - Examples! https://github.com/r-lib/actions/tree/master/examples
