@@ -34,7 +34,7 @@ There are two main licenses used for products by federal agencies (or their empl
 * Dept of Labor also uses CC0-1.0 License + additional info, e.g. [ableist language app](https://github.com/USDepartmentofLabor/ableist-language-detector/blob/main/LICENSE.md)
 * NASA uses [Apache 2.0](https://github.com/nasa/astrobee/blob/master/LICENSE) mostly
 * GSA uses [CC0-1.0 License](https://github.com/18F/fedramp-data#public-domain)
-* I use [CC0-1.0](https://github.com/nwfsc-timeseries/MARSS/blob/master/License.md) with a note at the top that the work is a US federal government work by US federal employees as part of their official duties.
+* I (Eli Holmes) use [CC0-1.0](https://github.com/nwfsc-timeseries/MARSS/blob/master/License.md) with a note at the top that the work is a US federal government work by US federal employees as part of their official duties.
 
 ## Disclaimers
 
