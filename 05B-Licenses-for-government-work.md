@@ -31,10 +31,14 @@ United States.
 
 ## Specifying the license for an R package
 
-* At the base level of your package, add a `LICENSE` text file with the above additional info (the text starting with "Software code created by U.S. Government ...").
-* Let's say you wanted to use the GPL-2 standard license. Then in your `DESCRIPTION` file, put the line
+* At the base level of your package, add a `LICENSE` text file. See for example, [US government work + CC0-1.0](https://github.com/nwfsc-timeseries/MARSS/blob/master/License.md).
+* Then in your `DESCRIPTION` file, put the line
 ```
-License: GPL-2 + file LICENSE
+License: file LICENSE
+```
+* What is in that `LICENSE` file? If you are using a standard license, like GPL-2 or GPL-3, then you put that license in the file. Search the internet for the text. But CRAN might complain if you do that and are submitting to CRAN. In that case, you could just do
+```
+License: GPL-2
 ```
 
 
